@@ -6,6 +6,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import android.widget.Toast
+import android.content.Intent
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -18,7 +19,7 @@ class MainActivity : AppCompatActivity() {
             insets
         }
         findViewById<android.widget.Button>(R.id.btnTakePhoto).setOnClickListener {
-            Toast.makeText(this, "Aquí abriremos la cámara", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, CameraActivity::class.java))
         }
 
         findViewById<android.widget.Button>(R.id.btnOpenGallery).setOnClickListener {
