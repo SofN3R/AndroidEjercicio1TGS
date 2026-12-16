@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ejercicio1Fotos</string>
+    <string name="initial_text"><b>Tus recuerdos</b>&#10;<b>en un solo lugar con </b><i><font color="#6741D9">memories</font></i></string>
+</resources>
