@@ -23,7 +23,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<android.widget.Button>(R.id.btnOpenGallery).setOnClickListener {
-            Toast.makeText(this, "Aquí mostraremos tus fotos", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, PhotoListActivity::class.java))
         }
     }
 }
